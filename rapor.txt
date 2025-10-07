@@ -1,0 +1,7 @@
+Model Performans Analizi 
+
+Bu çalışmada GPT-2, BERT ve T5 modelleri aynı metin üzerinde test edilmiştir. Her modelin performansı zaman, bellek kullanımı ve çıktı kalitesi açısından ölçülmüştür. Test sonuçlarına göre GPT-2 metin üretiminde oldukça güçlüdür; verdiği çıktı yaratıcı ve anlamlıdır, ancak çalışma süresi diğer modellere göre daha uzundur (18.829 saniye).
+
+BERT modeli, duygu analizinde en hızlı ve en hafif model olarak öne çıkmıştır (1.104 saniye, 0.01 GB). Test metni üzerinde POSITIVE duygu tespiti %100 güvenle yapılmıştır. Bu, BERT’in kısa metinlerde duygu analizinde yüksek doğruluk sağladığını göstermektedir. T5 modeli ise özetleme görevinde başarılıdır (3.436 saniye, 0.02 GB). Verilen metni kısa ve anlaşılır bir özet halinde sunabilmiştir, ancak bellek kullanımı GPT-2 ve BERT’e kıyasla biraz daha yüksektir.
+
+Sonuç olarak, hızlı duygu analizi için BERT, yaratıcı metin üretimi için GPT-2 ve metin özetleme görevleri için T5 kullanılması önerilmektedir. Bu çalışma sayesinde farklı LLM modellerinin görev bazlı güçlü ve zayıf yönleri anlaşılmış, gerçek dünyada hangi senaryolarda hangi modelin tercih edileceği konusunda değerli bilgiler elde edilmiştir.
